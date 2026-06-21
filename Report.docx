@@ -1,0 +1,78 @@
+BASIC NETWORK SNIFFER
+
+1. Objective
+
+The objective of this project is to develop a Basic Network Sniffer using Python and Scapy. The program captures network packets and analyzes their contents to understand network communication and protocol behavior.
+
+2. Introduction
+
+Network sniffing is the process of monitoring and capturing data packets travelling through a network. It helps in understanding how devices communicate and how protocols operate.
+
+This project uses the Scapy library to capture and analyze packets.
+
+3. Tools and Technologies
+
+* Python 3
+* Scapy Library
+* Npcap (Windows)
+* Visual Studio Code
+
+4. Methodology
+
+Step 1:
+Install Python and Scapy.
+
+Step 2:
+Create a packet sniffer using Scapy.
+
+Step 3:
+Capture network packets.
+
+Step 4:
+Extract Source IP and Destination IP.
+
+Step 5:
+Identify protocol type.
+
+Step 6:
+Display packet payload.
+
+Step 7:
+Store packet information in a log file.
+
+5. Features
+
+* Packet Capture
+* Source IP Detection
+* Destination IP Detection
+* Protocol Detection
+* Payload Analysis
+* Packet Logging
+
+6. Expected Output
+
+Packet #1
+
+Time: 2026-06-10 10:15:25
+
+Source IP: 192.168.1.10
+
+Destination IP: 142.250.183.14
+
+Protocol: TCP
+
+Packet Length: 74 bytes
+
+Payload: Example Data
+
+7. Applications
+
+* Network Monitoring
+* Security Analysis
+* Protocol Learning
+* Traffic Inspection
+* Cyber Security Education
+
+8. Conclusion
+
+The Basic Network Sniffer successfully demonstrates packet capture and packet analysis using Python and Scapy. The project helps in understanding network communication, protocol structures, and packet inspection techniques.
